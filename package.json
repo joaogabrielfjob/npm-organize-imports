@@ -1,0 +1,40 @@
+{
+  "name": "npm-organize-imports",
+  "version": "1.0.0",
+  "description": "Organize imports in JavaScript/TypeScript files using VSCode's organize imports functionality",
+  "main": "index.cjs",
+  "author": "João Job",
+  "license": "Apache-2.0",
+  "keywords": [
+    "organize",
+    "imports",
+    "typescript",
+    "javascript",
+    "vscode",
+    "format",
+    "sort"
+  ],
+  "scripts": {
+    "noi": "node index.cjs"
+  },
+  "bin": {
+    "noi": "index.cjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/joaogabrielfjob/npm-organize-imports.git"
+  },
+  "homepage": "https://github.com/joaogabrielfjob/npm-organize-imports",
+  "bugs": {
+    "url": "https://github.com/joaogabrielfjob/npm-organize-imports/issues"
+  },
+  "dependencies": {
+    "glob": "^10.3.10"
+  },
+  "peerDependencies": {
+    "typescript": "^4.0.0 || ^5.0.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
